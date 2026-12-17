@@ -1,0 +1,95 @@
+* {
+    font-family: 'Playfair Display', serif;
+    color: #F3F1E8
+}
+
+body {
+  background-color : #101A16;
+}
+
+.menu nav {
+  display : flex;
+  justify-content: center;
+  gap : 20px;
+  border-radius : 0px;
+  border : 2px solid white;
+  align-items: center;
+  height: 30px;
+}
+
+.box {
+  background-color: #294936;
+  border-radius: 0px;
+  border: 2px solid #72B85A;
+  text-align: center;
+}
+
+.moldura {
+  border-radius: 10px;
+  border: 5px;
+  background-color: black;
+  padding: 2px;
+  width: 200px;
+}
+
+p {
+  text-align: center;
+}
+
+h1 {
+  font-size: 20px;
+}
+
+h2 {
+  font-size: 18px;
+  text-align: center;
+}
+
+strong {
+  color : #C2B18F
+}
+
+.nomes {
+  background-color: #eec06b;
+  border-radius: 0px;
+  border: 2px solid white;
+  text-align: center;
+  font-size: 12px
+}
+
+img {
+  width: 350px;
+  height: auto;
+}
+
+nome {
+  display: block;
+  background-color: #eec06b;
+  border-radius: 0px;
+  border: 2px solid white;
+  text-align: center;
+  font-size: 12px;
+}
+
+footer{
+  padding: 0px;
+}
+
+.contactos {
+  background-color: #1C2923;
+  padding: 8px;
+}
+.contactos a{
+  display: flex;
+  text-align: center;
+  justify-content: center
+}
+
+.contactos img {
+  width: 25px;
+}
+
+#direitos {
+  background-color: #101A16;
+  width: 100%
+}
