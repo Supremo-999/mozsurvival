@@ -99,15 +99,14 @@ footer{
 
 @media (min-width: 601px) and (max-width: 1024px) {
   img {
-    width: 650px;
+    width: 100%;
+    height: auto;
   }
 }
 
 @media (min-width: 1025px) {
   img {
-    width: 1000px;
-  }
-  body {
-    background-color: red
+    width: 100%;
+    height: auto;
   }
 }
