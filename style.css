@@ -29,7 +29,7 @@ body {
   border: 5px;
   background-color: black;
   padding: 2px;
-  width: 200px;
+  width: 100%;
 }
 
 p {
@@ -55,11 +55,6 @@ strong {
   border: 2px solid white;
   text-align: center;
   font-size: 12px
-}
-
-img {
-  width: 350px;
-  height: auto;
 }
 
 nome {
@@ -92,4 +87,27 @@ footer{
 #direitos {
   background-color: #101A16;
   width: 100%
+}
+
+@media (max-width: 600px) {
+  img {
+    width: 100%;
+    height: auto;
+  }
+  
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+  img {
+    width: 650px;
+  }
+}
+
+@media (min-width: 1025px) {
+  img {
+    width: 1000px;
+  }
+  body {
+    background-color: red
+  }
 }
