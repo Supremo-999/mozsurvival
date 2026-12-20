@@ -49,14 +49,6 @@ strong {
   color : #C2B18F
 }
 
-.nomes {
-  background-color: #eec06b;
-  border-radius: 0px;
-  border: 2px solid white;
-  text-align: center;
-  font-size: 12px
-}
-
 nome {
   display: block;
   background-color: #eec06b;
